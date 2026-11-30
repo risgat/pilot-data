@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-11-30T15:53:23.090Z",
+ "updated": "2026-11-30T16:33:18.816Z",
  "regions": [
   {
    "id": "kandalaksha",
@@ -266,6 +266,84 @@
    "source": {
     "kind": "sample",
     "note": "пример для показа типа «сервис»; данные вымышленные"
+   }
+  },
+  {
+   "id": "chupa",
+   "name": "Чупа",
+   "type": "marina",
+   "region": "kandalaksha",
+   "lat": 66.27036,
+   "lon": 33.07128,
+   "photos": [],
+   "shelter": {
+    "N": "green",
+    "NE": "green",
+    "E": "yellow",
+    "SE": "green",
+    "S": "yellow",
+    "SW": "green",
+    "W": "green",
+    "NW": "green"
+   },
+   "shelterWave": {
+    "N": "green",
+    "NE": "green",
+    "E": "yellow",
+    "SE": "green",
+    "S": "green",
+    "SW": "green",
+    "W": "green",
+    "NW": "green"
+   },
+   "marina": {
+    "power": true,
+    "lift": "both",
+    "terms": "Автокран по заявке из Кандалакши или Петрозаводска.\nСлип - грунтовый съезд к воде. Только под малую осадку."
+   },
+   "water": "drinkable",
+   "waterNote": "колонка",
+   "fuel": [
+    "diesel",
+    "petrol"
+   ],
+   "fuelNote": "автозаправка",
+   "shop": "full",
+   "bath": true,
+   "fishing": true,
+   "signal": {
+    "mts": "good",
+    "megafon": "good",
+    "beeline": "good",
+    "tele2": "good"
+   },
+   "people": {
+    "type": "village"
+   },
+   "transport": {
+    "rail": {
+     "station": "Чупа",
+     "distanceKm": 8
+    },
+    "road": "paved"
+   },
+   "pier": "yes",
+   "bottom": [
+    "sand",
+    "rock"
+   ],
+   "anchorDepthM": [
+    2,
+    30
+   ],
+   "holding": "good",
+   "tide": {
+    "rangeM": 1.5
+   },
+   "maxDraftM": 3,
+   "source": {
+    "kind": "personal",
+    "year": 2026
    }
   }
  ],
